@@ -1,0 +1,8 @@
+venv/
+audio/
+*.csv
+*.apkg
+*.mp3
+api_key
+.env
+
